@@ -14,3 +14,5 @@ There's plenty of good IDE out there (Intellij, Eclipse) so why bother? vim feel
 - repetitive fixes for common problems
 
 vim-jide tries to bring back those features to vim
+
+[[getting started]]
